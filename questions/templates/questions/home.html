@@ -1,0 +1,169 @@
+{% extends 'layouts/base.html' %}
+
+{% block title %}
+Dashboard
+{% endblock %}
+
+{% block content %}
+
+<div class="container-custom">
+
+    <div class="mb-4">
+
+        <h2 class="fw-bold">
+
+            Home
+
+        </h2>
+
+        <p class="text-secondary">
+
+            Select an action to continue.
+
+        </p>
+
+    </div>
+
+    <!-- Study Site -->
+
+    <div class="card shadow-sm border-0 rounded-4 mb-4">
+
+        <div class="card-body">
+
+            <h5 class="mb-4">
+
+                <!--<i class="bi bi-geo-alt-fill text-primary"></i>-->
+
+                Study Site
+
+            </h5>
+
+            <div class="row">
+
+                <div class="col-md-4">
+
+                    <small class="text-secondary">
+
+                        State
+
+                    </small>
+
+                    <h5>
+
+                        Tamil Nadu
+
+                    </h5>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <small class="text-secondary">
+
+                        District
+
+                    </small>
+
+                    <h5>
+
+                        Tiruvallur
+
+                    </h5>
+
+                </div>
+
+                <div class="col-md-4">
+
+                    <small class="text-secondary">
+
+                        TB Unit
+
+                    </small>
+
+                    <h5>
+
+                        Tiruvallur TU
+
+                    </h5>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+
+            <div class="dashboard-card">
+
+                <i class="bi bi-person-plus-fill"></i>
+
+                <h4>
+
+                    New Participant
+
+                </h4>
+
+                <p>
+
+                    Start a new participant registration
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="dashboard-card">
+
+                <i class="bi bi-search"></i>
+
+                <h4>
+
+                    Search Participant
+
+                </h4>
+
+                <p>
+
+                    Search using Study ID or Nikshay ID
+
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+
+            <div class="dashboard-card">
+
+                <i class="bi bi-arrow-repeat"></i>
+
+                <h4>
+
+                    Pending Sync
+
+                </h4>
+
+                <p>
+
+                    3 Records waiting to synchronize
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}
