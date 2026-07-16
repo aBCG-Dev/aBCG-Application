@@ -1,0 +1,63 @@
+.app-navbar{
+
+    height:72px;
+
+    background:#0F4C81;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.12);
+
+}
+
+.app-title{
+
+    color:white;
+
+    font-size:22px;
+
+    font-weight:700;
+
+}
+
+.app-subtitle{
+
+    color:rgba(255,255,255,.75);
+
+    font-size:13px;
+
+}
+
+.btn-menu{
+
+    color:white;
+
+    font-size:24px;
+
+    border:none;
+
+}
+
+.btn-menu:hover{
+
+    color:white;
+
+}
+
+.btn-icon{
+
+    background:white;
+
+    border:none;
+
+    border-radius:30px;
+
+    padding:10px 18px;
+
+    font-weight:600;
+
+}
+
+.btn-icon i{
+
+    margin-right:8px;
+
+}

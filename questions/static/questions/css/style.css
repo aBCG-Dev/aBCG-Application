@@ -1,0 +1,49 @@
+body{
+
+    background:#F5F7FA;
+
+    font-family: 'Segoe UI', sans-serif;
+
+}
+
+.navbar{
+
+    height:70px;
+
+}
+
+.card{
+
+    border:none;
+
+    border-radius:15px;
+
+}
+
+.menu-card{
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.menu-card:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 12px 25px rgba(0,0,0,.15);
+
+}
+
+.card-body p{
+
+    color:#6c757d;
+
+}
+
+.display-4{
+
+    font-size:50px;
+
+}

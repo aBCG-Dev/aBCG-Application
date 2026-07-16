@@ -1,0 +1,40 @@
+:root{
+
+    /* Primary */
+
+    --primary:#0B5ED7;
+    --primary-dark:#084298;
+    --primary-light:#E7F1FF;
+
+    /* Status */
+
+    --success:#198754;
+    --warning:#FFC107;
+    --danger:#DC3545;
+
+    /* Background */
+
+    --background:#F4F7FC;
+    --surface:#FFFFFF;
+
+    /* Text */
+
+    --text:#212529;
+    --text-light:#6C757D;
+
+    /* Border */
+
+    --border:#DEE2E6;
+
+    /* Radius */
+
+    --radius-sm:8px;
+    --radius-md:12px;
+    --radius-lg:16px;
+
+    /* Shadow */
+
+    --shadow-sm:0 2px 8px rgba(0,0,0,.05);
+    --shadow-md:0 6px 20px rgba(0,0,0,.08);
+
+}

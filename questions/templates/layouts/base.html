@@ -1,0 +1,70 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>{% block title %}Adult BCG VE Study{% endblock %}</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{% static 'questions/css/variables.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/layout.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/navbar.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/cards.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/buttons.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/forms.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/pages.css' %}">
+    <link rel="stylesheet" href="{% static 'questions/css/responsive.css' %}">
+
+    {% block extra_css %}
+
+    {% endblock %}
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    {% include 'includes/navbar.html' %}
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        {% block content %}
+
+        {% endblock %}
+
+    </main>
+
+    <!-- Footer -->
+
+    {% include 'includes/footer.html' %}
+
+    <!-- Bootstrap JS -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script src="{% static 'questions/js/app.js' %}"></script>
+
+    {% block extra_js %}
+
+    {% endblock %}
+
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+body{
+
+    margin:0;
+
+    font-family:'Inter',sans-serif;
+
+    background:#F4F7FB;
+
+}
+
+.main-content{
+
+    margin-top:82px;
+
+    padding:35px;
+
+}
+
+.container-custom{
+
+    max-width:1400px;
+
+    margin:auto;
+
+}

@@ -1,0 +1,47 @@
+.dashboard-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:35px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.dashboard-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 14px 30px rgba(0,0,0,.15);
+
+}
+
+.dashboard-card i{
+
+    font-size:42px;
+
+    color:#0F4C81;
+
+}
+
+.dashboard-card h4{
+
+    margin-top:20px;
+
+    font-weight:700;
+
+}
+
+.dashboard-card p{
+
+    color:#6B7280;
+
+}
