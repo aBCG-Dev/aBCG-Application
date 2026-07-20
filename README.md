@@ -1,2 +1,2 @@
 # aBCG-Application
-Adult BCG application and Cenral server Development 
+Adult BCG application and Central server Development 
