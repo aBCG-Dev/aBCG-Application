@@ -1,0 +1,52 @@
+.row{
+  margin: 0em !important;
+}
+
+.card{
+  margin: 0.5em !important
+}
+
+.card-body{
+  font-size: 0.9rem !important;
+}
+
+.middle-right-grid{
+  font-size: 0.8rem !important;
+}
+
+.middle-left-grid,
+.main-grid-left,
+.filter-fill-grid,
+.fir-list-grid-left{
+  border-right-width: 0.1px !important;
+  border-right-style: solid !important;
+  border-right-color: lightgray;
+}
+
+.selected-filter-list-grid,
+.metaDataHeader {
+  border-bottom-width: 0.1px !important;
+  border-bottom-style: solid !important;
+  border-bottom-color: lightgray;
+}
+
+.query-img-enlarged{
+  margin: 1em !important;
+}
+
+.carousel-control-next,
+.carousel-control-prev {
+    filter: invert(100%);
+}
+
+input[class=filter-text] {
+  visibility: collapse;
+}
+
+input[class=filter-check]:checked ~ .filter-form .form-control {
+  visibility: visible;
+}
+
+.footer-grid{
+  position: absolute;
+}

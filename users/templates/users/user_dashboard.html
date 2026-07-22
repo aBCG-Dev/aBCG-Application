@@ -1,0 +1,30 @@
+{% extends "users/base.html" %}
+{% load crispy_forms_tags %}
+{% load static %}
+{% load user_tags %}
+
+{% block content %}
+
+<!-- Welcome Header with Designation and Section Info -->
+<legend class="ml-1 h4 text-primary">
+  <strong>Welcome</strong> {{ user.profile.first_name }} {{ user.profile.middle_name }} {{ user.profile.last_name }}
+  <small class="text-muted">
+    {% if user.profile.section.sec_code != 0 %}
+      ({{ user.profile.designation }})
+    {% endif %}
+  </small>
+</legend>
+<div class="small ml-1 mb-3"><strong>Last Login {{user.last_login}}</strong></div>
+
+
+
+
+
+{% endblock content %}
+
+{% block javascript %}
+<script>
+ 
+</script>
+
+{% endblock javascript %}

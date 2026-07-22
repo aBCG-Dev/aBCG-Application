@@ -1,0 +1,135 @@
+{% extends "users/base.html" %}
+{% load static %}
+{% block content %}
+{% load crispy_forms_tags %}
+{% load crispy_forms_field %}
+<article class="media content-section rounded">
+	<img class="rounded-circle article-img" src="{% static 'images/reg.png' %}">	
+	<div class="col-md-10">
+		<legend class="border-bottom ml-1 text-success font-weight-bold">
+		<i class="fa fa fa-address-card fa-1x"></i>
+			USER REGISTRATION FORM
+		</legend>
+		<div class="row row-centered no-gutters">
+			<div class="col-md-12">
+				<p class="border-bottom article-title"><strong>Organization : </strong>Indian Council of Medical Research 
+				</p>
+			</div>
+			<div class="col-md-12">
+				<p class="border-bottom article-title"><strong>Institute : </strong>National Institute for Research in Tuberculosis
+				</p>
+			</div>
+			<div class="col-md-4">
+				<p class="border-bottom article-title"><strong>Registration Date :</strong> {{ current_date|date:"d M Y (D)" }}</p>
+			</div>
+		</div>
+	</div>
+</article>
+
+<form method="POST" enctype="multipart/form-data">
+	{% csrf_token %}
+	<div class="content-section">
+		<fieldset class="form-group">
+			<div class="content-section col-md-12">
+				<legend class="border-bottom">
+					<h6>
+						<strong class="text-info">
+							<i class="fa fa-address-card fa-1x text-info"></i>
+								LOGIN INFORMATION
+						</strong>
+					</h6> 
+				</legend>
+				{{ user_form.email|as_crispy_field }}
+				{{ user_form.password1|as_crispy_field }}
+				{{ user_form.password2|as_crispy_field }}
+			</div>
+		
+			<div class="content-section col-md-12">
+				<legend class="border-bottom">
+					<h6>
+						<strong class="text-info">
+							<i class="fa fa-address-card fa-1x text-info"></i>
+								PERSONAL INFORMATION
+						</strong>
+					</h6> 
+				</legend>
+				<div class="row row-centered">
+					<div class="col-md-4">
+						{{ profile_form.first_name|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.middle_name|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.last_name|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.gender|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.dob|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.mobile|as_crispy_field }}
+					</div>
+				</div>
+			</div>
+
+			<div class="content-section col-md-12">
+				<legend class="border-bottom">
+					<h6>
+						<strong class="text-info">
+							<i class="fa fa-address-card fa-1x text-info"></i>
+								OTHER INFORMATION
+						</strong>
+					</h6> 
+				</legend>
+				<div class="row row-centered">
+					<div class="col-md-4">
+						{{ profile_form.designation|as_crispy_field }}
+					</div>
+					<div class="col-md-4">
+						{{ profile_form.dept_name|as_crispy_field }}
+					</div>
+				</div>
+			</div>
+			{{ user_form.captcha|as_crispy_field }}
+		</fieldset>
+
+		<div class="form-group">
+			<button class="btn btn-primary">Sign Up</button>
+		</div>
+		<div class="border-top pt-3">
+			<small class="text-muted">Already Have an account? <a class="ml-2" href="{% url 'users:login' %}">Sign In</a></small>
+		</div>
+	</div>
+</form>
+{% endblock content %}
+
+{% block javascript %}
+<script type="text/javascript">
+	$(function() {
+	    // Add refresh button after field (this can be done in the template as well)
+	    $('img.captcha').after(
+	            $('<button href="#void" class="btn btn-outline-info btn-xs ml-2 mb-2 captcha-refresh"><i class="fas fa-sync-alt"></i></button>')
+	            );
+
+	    // Click-handler for the refresh-link
+	    $('.captcha-refresh').click(function(){
+	        var $form = $(this).parents('form');
+	        var url = location.protocol + "//" + window.location.hostname + ":"
+	                  + location.port + "/captcha/refresh/";
+
+	        // Make the AJAX-call
+	        $.getJSON(url, {}, function(json) {
+	            $form.find('input[name="captcha_0"]').val(json.key);
+	            $form.find('img.captcha').attr('src', json.image_url);
+	        });
+
+	        return false;
+	    });
+
+	    $('#id_captcha_1').addClass('form-control');
+	});
+</script>
+{% endblock javascript %}

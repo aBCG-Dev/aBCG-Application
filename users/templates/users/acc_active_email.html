@@ -1,0 +1,8 @@
+{% autoescape off %}  
+Dear {{ user.profile.first_name }} {{ user.profile.middle_name }} {{ user.profile.last_name }},  
+Please click on the link to confirm your registration,  
+http://10.40.100.71:8000{% url 'account_activation' uidb64=uid token=token %}  
+
+Your username, in case you’ve forgotten: {{user.email}}
+
+{% endautoescape %}  
